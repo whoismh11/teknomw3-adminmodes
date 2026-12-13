@@ -196,3 +196,9 @@ Use the first 3 letters for PlayerName and MapName.
 - `^0` - Black
 - `^:` - Dark yellow
 - `^;` - Dark blue
+
+## License
+
+Copyright (c) 2023–2026 Mohammad Hadadpour (`whoismh11`).
+
+Licensed under the GNU Affero General Public License v3.0 (GNU AGPLv3). See [LICENSE](LICENSE) for details.
