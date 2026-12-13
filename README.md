@@ -1,26 +1,34 @@
 # TeknoMW3 Adminmodes
-[TeknoGods](https://teknogods.com) Call of Duty: Modern Warfare 3 - MyAdmin &amp; NaaBAdmin &amp; NaaBAdminiSnipe advanced admin-modes.
+
+> **Archived:** This repository is no longer maintained and is preserved for historical reference.
+
+[TeknoGods](https://teknogods.com) Call of Duty: Modern Warfare 3 - MyAdmin & NaaBAdmin & NaaBAdminiSnipe advanced admin-modes.
 
 An advanced server administration tool for InfinityScript MW3 servers.
 
 > Based on ServerControll by Dargula
 
 ## Contents
+
 - [MyAdmin](MyAdmin)
 - [NaaBAdmin](NaaBAdmin)
 - [NaaBAdminiSniPe](NaaBAdminiSniPe)
 
 ## How to use
+
 1. Move the `MyAdmin.auto.dll` file to your `scripts` folder (in your dedicated server folder).
 2. Start your dedicated server and wait for it to run successfully. Close it when it's done.
 3. Go to the `MyAdmin` folder (in your `scripts` folder) and configure your server.
 4. Restart (relaunch) your server and enjoy!
+
 - First you need to delete old versions (if you have already used the old version of MyAdmin).
 
 ## Other info
 
 ### MyAdmin commands
+
 #### User commands
+
 - `!exitlist`
 - `!warnlist`
 - `!reportlist`
@@ -56,6 +64,7 @@ An advanced server administration tool for InfinityScript MW3 servers.
 - `!drunk`
 
 #### Friend commands (+ User commands)
+
 - `!mod`
 - `!k`
 - `!kick`
@@ -77,6 +86,7 @@ An advanced server administration tool for InfinityScript MW3 servers.
 - `!team`
 
 #### Member commands (+ User, Friend commands)
+
 - `!status`
 - `!alias`
 - `!scream`
@@ -94,6 +104,7 @@ An advanced server administration tool for InfinityScript MW3 servers.
 - `!tbe`
 
 #### Moderator commands (+ User, Friend, Member commands)
+
 - `!maprotate`
 - `!listall`
 - `!setpw`
@@ -124,6 +135,7 @@ An advanced server administration tool for InfinityScript MW3 servers.
 - `!ka`
 
 #### Owner commands (+ User, Friend, Member, Moderator commands)
+
 - `!resetadmin`
 - `!add`
 - `!del`
@@ -142,18 +154,24 @@ An advanced server administration tool for InfinityScript MW3 servers.
 - `!svname`
 
 ### How to get Owner rank
+
 Join your server and use this command: `!iamgod`
 
 ### How to change mode and map (both)
+
 Use this command: `!mod [ModeName] [MapName]`
+
 - Example: `!mod tdm dome`
 
 ### How to quickly use long commands (short commands)
+
 Use the first 3 letters for PlayerName and MapName.
+
 - Example 1: Kick a player: `!k mh1 cheating`
 - Example 2: Change the map to Seatown: `!map sea`
 
 ### MyAdmin ranks
+
 - Level 9: Owner
 - Level 8: Leader
 - Level 7: Moderator
@@ -165,6 +183,7 @@ Use the first 3 letters for PlayerName and MapName.
 - Level 1: Friend
 
 ### Colors
+
 - `^1` - Red
 - `^2` - Green
 - `^3` - Yellow
@@ -177,6 +196,3 @@ Use the first 3 letters for PlayerName and MapName.
 - `^0` - Black
 - `^:` - Dark yellow
 - `^;` - Dark blue
-
-## Contribution
-- [Discord](https://discord.gg/2JjvhAk)
